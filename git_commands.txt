@@ -1,0 +1,6 @@
+git init : To initialize the empty git repository to directory.
+git status : About any untracked file and if any file is ready to commit.
+git add fileName : file goes to staged area.
+git rm --cached fileName : file rollback from staged area to untracked.
+git commit -m "enter message" : To commit the changes, that git being track.
+git restore fileName : To restore the deleted the file
