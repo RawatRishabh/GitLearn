@@ -1,4 +1,4 @@
-git init : To initialize the empty git repository to directory.
+qgit init : To initialize the empty git repository to directory.
 git status : About any untracked file and if any file is ready to commit.
 git add fileName : file goes to staged area.
 git rm --cached fileName : file rollback from staged area to untracked.
@@ -12,3 +12,5 @@ git push repo_name local_branch:repo_branch
 git pull repo_name repo_branch (code fetch from repo repo_branch to local current branch)
 git remote set-url origin https://token/RawatRishabh/GitLearn.git (update the remote-url)
 git clone url (to copy code from remote repo to local system, don't need to initialize the git)
+
+This is done via GitHub UI.
