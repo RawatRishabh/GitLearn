@@ -4,3 +4,11 @@ git add fileName : file goes to staged area.
 git rm --cached fileName : file rollback from staged area to untracked.
 git commit -m "enter message" : To commit the changes, that git being track.
 git restore fileName : To restore the deleted the file
+git remote add origin https://github.com/RawatRishabh/GitLearn.git (save remote repo location in local repo)
+git branch -M main (make the current branch name from master to main, in local repo)
+git remote set-url origin https://token/RawatRishabh/GitLearn.git (to enable the authentication b/w remote repo and local repo via PAT)
+git remote -v (list of remote repo that is saved in local repo)
+git push repo_name local_branch:repo_branch 
+git pull repo_name repo_branch (code fetch from repo repo_branch to local current branch)
+git remote set-url origin https://token/RawatRishabh/GitLearn.git (update the remote-url)
+git clone url (to copy code from remote repo to local system, don't need to initialize the git)
